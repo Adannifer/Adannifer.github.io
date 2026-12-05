@@ -186,6 +186,10 @@
     .kp-hmw{background:#170a24;} .kp-hmw b{color:#D7FF45;} .kp-hmw p{margin:0; font-family:'Inter',sans-serif; font-size:clamp(1.15rem,1.7vw,1.45rem); font-weight:700; line-height:1.35; color:#F7F1EA;}
     .kp-user{background:#fff; border:1px solid rgba(23,10,36,.08); border-radius:18px; padding:18px 22px;} .kp-user p{margin:0; font-size:.92rem; line-height:1.5; color:#3a2c48;}
     @media (max-width:760px){ .kp-row{grid-template-columns:1fr;} }
+    .kx-tests{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:14px; align-items:start;}
+    .kx-tests figure{margin:0;} .kx-tests img{width:100%; aspect-ratio:4/5; object-fit:contain; background:#efe8ef; display:block; border-radius:14px;}
+    .kx-tests figcaption{margin-top:8px; font-size:.86rem; font-weight:600; color:#170a24;} .kx-tests figcaption b{color:#FF1AA8; margin-right:6px;}
+    @media (max-width:760px){ .kx-tests{grid-template-columns:1fr;} }
     .kx-trig{margin:-4px 0 12px; font-size:.84rem; color:#865177; font-weight:600;}
     .kx-meta{display:flex; flex-direction:column; gap:14px; height:100%;} .kx-meta p{margin:2px 0 0;}
     .kx-try{align-self:flex-start; margin-top:auto; background:#D7FF45; color:#170a24; border-radius:999px; padding:8px 16px; font-size:.82rem; font-weight:800; text-decoration:none;}
@@ -356,8 +360,13 @@
     </div>
 
     <div class="proj-section pb">
-      <div class="proj-section-head"><h2 class="proj-section-title">Feedback</h2><p class="proj-section-note">Friends after trying it.</p></div>
+      <div class="proj-section-head"><h2 class="proj-section-title">Feedback</h2><p class="proj-section-note">Friends tried it on their own laptops.</p></div>
       <div class="proj-section-body">
+        <div class="kx-tests">
+          <figure><img src="kaomoji/test-install.jpg" alt="A tester loading the unpacked extension in Chrome" loading="lazy"><figcaption><b>01</b>Install it</figcaption></figure>
+          <figure><img src="kaomoji/test-chat.jpg" alt="A tester asking the cat for a hug and getting three kaomoji" loading="lazy"><figcaption><b>02</b>Ask for a mood</figcaption></figure>
+          <figure><img src="kaomoji/test-favorites.jpg" alt="A tester saving a favorite and copying from the library" loading="lazy"><figcaption><b>03</b>Save and copy</figcaption></figure>
+        </div>
         <div class="kc-quotes kc-quotes--fb">
           <blockquote class="good"><b>Job done</b><p>"So convenient. No more searching 'cute kaomoji'."</p></blockquote>
           <blockquote class="good"><b>Joyful</b><p>"Such a cute mascot, and it blinks!"</p></blockquote>
