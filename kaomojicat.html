@@ -186,6 +186,7 @@
     .kp-hmw{background:#170a24;} .kp-hmw b{color:#D7FF45;} .kp-hmw p{margin:0; font-family:'Inter',sans-serif; font-size:clamp(1.15rem,1.7vw,1.45rem); font-weight:700; line-height:1.35; color:#F7F1EA;}
     .kp-user{background:#fff; border:1px solid rgba(23,10,36,.08); border-radius:18px; padding:18px 22px;} .kp-user p{margin:0; font-size:.92rem; line-height:1.5; color:#3a2c48;}
     @media (max-width:760px){ .kp-row{grid-template-columns:1fr;} }
+    .kx-trig{margin:-4px 0 12px; font-size:.84rem; color:#865177; font-weight:600;}
     .kx-meta{display:flex; flex-direction:column; gap:14px; height:100%;} .kx-meta p{margin:2px 0 0;}
     .kx-try{align-self:flex-start; margin-top:auto; background:#D7FF45; color:#170a24; border-radius:999px; padding:8px 16px; font-size:.82rem; font-weight:800; text-decoration:none;}
     .kx-tree{margin-top:18px; display:flex; flex-direction:column; align-items:center; gap:14px;}
@@ -235,7 +236,8 @@
       <span class="proj-num">Interaction Design · Chrome Extension</span>
       <h1 class="proj-title">KAOMOJI<span class="pr-star">★</span>CAT</h1>
       <div class="proj-meta-row">
-        <span>Self-directed</span>
+        <span>Solo · Self-directed</span>
+        <span>Dec 2025, refined Dec 2026</span>
         <span>p5.js to Chrome MV3</span>
         <span>Working prototype</span>
       </div>
@@ -310,16 +312,18 @@
     </div>
 
     <div class="proj-section pb">
-      <div class="proj-section-head"><h2 class="proj-section-title">Iterations</h2><p class="proj-section-note">Five calls made while building.</p></div>
+      <div class="proj-section-head"><h2 class="proj-section-title">Iteration Timeline</h2><p class="proj-section-note">Five versions, and what triggered each one.</p></div>
       <div class="proj-section-body">
-        <p class="pb-step"><span>01</span>From random replies to a real job</p>
+        <p class="pb-step"><span>v1</span>From random replies to a real job</p>
         <div class="kc-vid"><iframe src="https://player.vimeo.com/video/1248764455?autoplay=1&amp;muted=1&amp;loop=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Kaomoji pet, first version" loading="lazy"></iframe></div>
-        <p class="kc-cap">v1: a draggable pet with random replies. It could answer, but not help.</p>
+        <p class="kc-cap">v1: a draggable pet with random replies. Trigger: classroom feedback to give it a real job.</p>
 
-        <p class="pb-step"><span>02</span>The pet leads, the library waits</p>
+        <p class="pb-step"><span>v2</span>The pet leads, the library waits</p>
+        <p class="kx-trig">Trigger: in design review, a library-first layout buried the cat.</p>
         <div class="kx-hier"><div><i>🐱</i><b>Default</b>Small floating cat</div><span>→</span><div><i>💬</i><b>Click</b>Compact chat</div><span>→</span><div><i>📚</i><b>Settings</b>Full library</div></div>
 
-        <p class="pb-step"><span>03</span>A character that works small</p>
+        <p class="pb-step"><span>v3</span>A character that works small</p>
+        <p class="kx-trig">Trigger: in review, the robot screen read as a tiny device.</p>
         <div class="kc-chars">
           <div class="pb-card"><div class="stage"><img src="kaomoji/char-robot.png" alt="Pink robot screen character" loading="lazy"></div><p>Robot: reads as a device</p></div>
           <div class="pb-card"><div class="stage"><img src="kaomoji/char-glow.png" alt="Soft glowing pink character" loading="lazy"></div><p>Glow: no silhouette</p></div>
@@ -332,13 +336,15 @@
           <figure><img src="kaomoji/char-cat.png" width="16" height="16" alt="Cat icon at 16px">16px</figure>
         </div></div>
 
-        <p class="pb-step"><span>04</span>Keep the face</p>
+        <p class="pb-step"><span>v4</span>Keep the face</p>
+        <p class="kx-trig">Trigger: in daily use, long kaomoji became unreadable on the cat's face.</p>
         <div class="kc-ba">
           <div class="pb-card"><b>Before</b><div class="face"><img src="kaomoji/cat-face-before.png" alt="Cat with a long kaomoji printed on its face" loading="lazy"></div><p>Replies replaced the face.</p></div>
           <div class="pb-card"><b>After</b><div class="face after">^ ^</div><p>The face stays; replies live in the chat.</p></div>
         </div>
 
-        <p class="pb-step"><span>05</span>Fix Chrome's edge cases</p>
+        <p class="pb-step"><span>v5</span>Fix Chrome's edge cases</p>
+        <p class="kx-trig">Trigger: hands-on testing in real Chrome, including New Tab.</p>
         <div class="kc-bug">
           <img src="kaomoji/bug-popup-clipped.jpg" alt="Early toolbar popup clipped into a narrow strip" loading="lazy">
           <div>
