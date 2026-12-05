@@ -187,6 +187,18 @@
     .jx-hmw em{font-style:normal; color:#FF1AA8;}
     .jx-4{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; align-items:start;}
     @media (max-width:760px){ .jx-probs{grid-template-columns:1fr;} .jx-4{grid-template-columns:1fr 1fr;} }
+    .jx-dirs{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; align-items:start;}
+    .jx-dir{background:#fff; border:1px solid rgba(23,10,36,.08); border-radius:18px; padding:16px; display:flex; flex-direction:column; gap:10px;}
+    .jx-dir b{font-size:1rem; color:#170a24;} .jx-dir img{width:100%; height:auto; display:block; border-radius:10px; border:1px solid rgba(23,10,36,.08);}
+    .jx-dir p{margin:0; font-size:.84rem; line-height:1.45; color:#3a2c48;}
+    .jx-v{align-self:flex-start; font-size:.7rem; font-weight:800; letter-spacing:.1em; border-radius:999px; padding:3px 10px; background:#F3EEF6; color:#6C6980;}
+    .jx-dir--now{border:2px solid #FF1AA8;} .jx-dir--now .jx-v{background:#FF1AA8; color:#fff;}
+    .jx-dec{display:grid; grid-template-columns:repeat(3,1fr); gap:12px;}
+    .jx-dec div{background:#fff; border:1px solid rgba(23,10,36,.08); border-radius:16px; padding:16px 18px;}
+    .jx-dec i{display:block; font-style:normal; font-size:.64rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#d4007f; margin-top:10px;} .jx-dec i:first-child{margin-top:0;}
+    .jx-dec p{margin:2px 0 0; font-size:.9rem; line-height:1.4; color:#170a24;}
+    .jx-ai{margin-top:14px; font-size:.86rem; line-height:1.5; color:#3a2c48;}
+    @media (max-width:760px){ .jx-dirs,.jx-dec{grid-template-columns:1fr;} }
     @media (max-width:760px){ .jx-q,.jx-2,.jx-3,.jx-sub{grid-template-columns:1fr;} .jx-pal{grid-template-columns:repeat(3,1fr);} .jx-arrow{transform:rotate(90deg);} }
   </style>
   <section class="proj-hero">
@@ -214,7 +226,9 @@
         <div class="proj-stats-strip">
           <div class="proj-stat-item"><span class="proj-stat-n">94%</span><span class="proj-stat-l">Visitors on mobile</span></div>
           <div class="proj-stat-item"><span class="proj-stat-n">3</span><span class="proj-stat-l">Versions shipped</span></div>
+          <div class="proj-stat-item"><span class="proj-stat-n">8</span><span class="proj-stat-l">Page templates</span></div>
           <div class="proj-stat-item"><span class="proj-stat-n">15%</span><span class="proj-stat-l">Subscribe &amp; save</span></div>
+          <div class="proj-stat-item"><span class="proj-stat-n">2 mo</span><span class="proj-stat-l">Concept to launch</span></div>
         </div>
       </div>
       <div class="proj-right-col">
@@ -256,6 +270,29 @@
     </div>
 
     <div class="proj-section pb">
+      <div class="proj-section-head"><h2 class="proj-section-title">Directions Explored</h2><p class="proj-section-note">Three versions, homepage and product page.</p></div>
+      <div class="proj-section-body">
+        <div class="jx-dirs">
+          <div class="jx-dir"><span class="jx-v">v1</span><b>Default theme</b>
+            <img src="joydotz_branding/web/jd-hero-before.jpg" alt="v1 homepage on a default theme" loading="lazy"><img src="joydotz_branding/web/jd-product-before.jpg" alt="v1 product page" loading="lazy">
+            <p>Why it changed: placeholder content, no way to compare shapes or ways to buy.</p></div>
+          <div class="jx-dir"><span class="jx-v">v2</span><b>Led with the hero film</b>
+            <img src="joydotz_branding/web/jd-hero-after.jpg" alt="v2 homepage led by the hero film" loading="lazy"><img src="joydotz_branding/web/jd-product-after.jpg" alt="v2 product page" loading="lazy">
+            <p>Why it changed: 94% of visitors were on phones, where the film and hover effects did not work.</p></div>
+          <div class="jx-dir jx-dir--now"><span class="jx-v">v3</span><b>Product-led, mobile-first</b>
+            <img src="joydotz_ux/v3-home.jpg" alt="v3 homepage showing the three products" loading="lazy"><img src="joydotz_ux/v3-product-onetime.jpg" alt="v3 product page with the subscription module" loading="lazy">
+            <p>Live now: shapes up front, both ways to buy compared on one screen.</p></div>
+        </div>
+        <p class="pb-step"><span>At a glance</span>Data, decision, result</p>
+        <div class="jx-dec">
+          <div><i>Data</i><p>94% of visitors on mobile</p><i>Decision</i><p>Rebuild mobile-first</p><i>Result</i><p>v3 layout built for one thumb</p></div>
+          <div><i>Data</i><p>Shoppers ask "buy once or subscribe?"</p><i>Decision</i><p>Compare both options on one screen</p><i>Result</i><p>Framed two-option module with a cancel-anytime note</p></div>
+          <div><i>Data</i><p>The hero film did not work on mobile</p><i>Decision</i><p>Make the hero product-led</p><i>Result</i><p>Three shapes and prices on the first screen</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-section pb">
       <div class="proj-section-head"><h2 class="proj-section-title">Decision 1</h2><p class="proj-section-note">What shoppers see first. Answers Q1.</p></div>
       <div class="proj-section-body">
         <p class="pb-step"><span>v2</span>Lead with mood</p>
@@ -274,7 +311,7 @@
       <div class="proj-section-head"><h2 class="proj-section-title">Decision 2</h2><p class="proj-section-note">Choosing by shape, not name. Answers Q1.</p></div>
       <div class="proj-section-body">
         <p class="pb-lede">"Blush Flower", "Daydream Cloud" and "Softwing Butterfly" mean little until you see them. People recognize the shape faster than the product name, so I turned the three shapes into icons above the listing. Hover a product and its shape lights up while the card switches to the patch being worn.</p>
-        <figure class="jx-fig"><div class="jx-vid" style="padding-top:56.53%"><iframe src="https://player.vimeo.com/video/1248982323?autoplay=1&amp;muted=1&amp;loop=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Joydotz product listing: shapes light up on hover" loading="lazy"></iframe></div><figcaption>Hover a product, its shape lights up</figcaption></figure>
+        <figure class="jx-fig"><div class="jx-vid" style="padding-top:56.53%"><iframe src="https://player.vimeo.com/video/1248989673?autoplay=1&amp;muted=1&amp;loop=1&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Joydotz product listing: shapes light up on hover" loading="lazy" style="top:-16.35%; height:132.7%;"></iframe></div><figcaption>Hover a product, its shape lights up</figcaption></figure>
         <p class="jx-fine">This relied on hover, which phones don't have. It's one reason version 3 puts the shapes themselves on the homepage, so the comparison works with a thumb.</p>
       </div>
     </div>
@@ -354,6 +391,7 @@
           <div><i style="background:#ACB3EF"></i><b>Periwinkle</b><code>#ACB3EF</code></div>
           <div><i style="background:#865177"></i><b>Plum</b><code>#865177</code></div>
         </div>
+        <p class="jx-ai"><strong>AI image workflow:</strong> product visuals were made with GPT image generation and Seedance, then composited in Photoshop to fix errors in the patches' holographic finish, material and shape.</p>
         <a class="jx-link" href="joydotz.html">See the full brand system ↗</a>
       </div>
     </div>

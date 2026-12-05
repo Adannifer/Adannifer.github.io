@@ -7,6 +7,18 @@ gsap.registerPlugin(ScrollTrigger);
 // clicks for several seconds) when a nav link sends the visitor back to index.html.
 try { sessionStorage.setItem('introPlayed', '1'); } catch (e) {}
 
+// Send "back" and nav links to whichever homepage the visitor came from (index, uiux or adobe).
+(function () {
+  let home = null;
+  try { home = sessionStorage.getItem('jqHome'); } catch (e) {}
+  if (!home || home === 'index.html') return;
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('a[href^="index.html"], a[href^="uiux.html"]').forEach(function (a) {
+      a.setAttribute('href', a.getAttribute('href').replace(/^(index|uiux)\.html/, home));
+    });
+  });
+})();
+
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 
