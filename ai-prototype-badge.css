@@ -1,0 +1,32 @@
+.vcard-media:has(> .ai-prototype-badge) {
+  position: relative;
+}
+
+.ai-prototype-badge {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: calc(100% - 24px);
+  padding: 8px 11px;
+  border: 1px solid #764166;
+  border-radius: 6px;
+  background: #fff7fc;
+  color: #401333;
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 1.3;
+  letter-spacing: 0;
+  pointer-events: none;
+}
+
+.ai-prototype-badge strong {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.ai-prototype-badge span {
+  font-weight: 600;
+}
