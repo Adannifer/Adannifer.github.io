@@ -25,6 +25,45 @@
   background-size: 32px 32px;
 }
 
+.project-tool--codex {
+  background-image: url('codex-logo.png');
+  background-size: contain;
+}
+
+.project-tool--chrome {
+  background: #fff url('tool-logos/chrome-extension.png') center / contain no-repeat;
+}
+
+.project-tool--loveart {
+  background-image: url('tool-logos/loveart.png');
+  background-size: 48px 48px;
+  background-position: center;
+  border-radius: 50%;
+}
+
+.project-tool--flora {
+  background: transparent url('tool-logos/flora.png') center / contain no-repeat;
+}
+
+.project-tool--chatgpt {
+  background: #fff url('tool-logos/chatgpt.png') center / 26px 26px no-repeat;
+}
+
+.project-tool--photoshop {
+  background-image: url('tool-logos/photoshop.png');
+  background-size: 100% 100%;
+}
+
+.project-tool--illustrator {
+  background-image: url('tool-logos/illustrator.png');
+  background-size: 100% 100%;
+}
+
+.project-tool--creative-cloud {
+  background-image: url('tool-logos/creative-cloud.png');
+  background-size: 100% 100%;
+}
+
 .project-tool--figma {
   background-image: url('tool-logos/figma.png');
   background-size: 59.34px 33.29px;
