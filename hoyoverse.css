@@ -1,0 +1,59 @@
+.hoyo-page { background: #f7f1ea; color: #170a24; font-family: var(--font-body); }
+.hoyo-page *, .hoyo-page *::before, .hoyo-page *::after { box-sizing: border-box; }
+.hoyo-page main { display: block; }
+.hoyo-page #nav { position: absolute; background: #f7f1ea; }
+.hoyo-page a:focus-visible { outline: 3px solid #641ba3; outline-offset: 5px; }
+.hoyo-page img { display: block; max-width: 100%; }
+.hoyo-wrap { width: min(1120px, 88%); margin-inline: auto; }
+.hoyo-hero { position: relative; height: 660px; margin-top: 60px; overflow: hidden; background: #324c34; }
+.hoyo-hero-image { width: 100%; height: 100%; object-fit: cover; object-position: center 43%; }
+.hoyo-hero-shade { position: absolute; inset: 0; background: linear-gradient(transparent 25%, rgba(10, 24, 17, .88)); }
+.hoyo-hero-copy { position: absolute; inset: auto 6% 48px; color: #fff; }
+.hoyo-status { font-size: 13px; font-weight: 600; margin: 0 0 18px; line-height: 1.6; }
+.hoyo-page h1 { font-family: var(--font-display); font-size: 96px; font-weight: 900; text-transform: uppercase; line-height: .95; letter-spacing: 0; margin: 0 0 22px; text-wrap: balance; }
+.hoyo-hero-copy > p:last-child { font-size: 16px; line-height: 1.5; }
+.hoyo-intro { padding-block: 76px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 72px; }
+.hoyo-page h2 { font-family: var(--font-display); font-size: 32px; font-weight: 900; text-transform: uppercase; line-height: 1.1; letter-spacing: 0; margin: 0 0 24px; text-wrap: balance; }
+.hoyo-intro h2 { font-size: 28px; font-weight: 800; }
+.hoyo-page p { font-size: 16px; font-weight: 400; line-height: 1.85; max-width: 65ch; }
+.hoyo-page .hoyo-status { font-size: 12px; font-weight: 700; text-transform: uppercase; line-height: 1.6; }
+.hoyo-intro p + p { margin-top: 20px; }
+.hoyo-intro .hoyo-lead { font-size: 19.2px; font-weight: 600; line-height: 1.6; }
+.hoyo-intro .hoyo-note { font-size: 13px; color: #635b65; }
+.hoyo-facts { margin: 0; align-self: start; }
+.hoyo-facts > div { padding: 16px 0; border-bottom: 1px solid #d8ced5; }
+.hoyo-facts > div:first-child { padding-top: 0; }
+.hoyo-facts dt { font-size: 12px; color: #635b65; margin-bottom: 6px; }
+.hoyo-facts dd { font-size: 15px; line-height: 1.6; margin: 0; }
+.hoyo-section { padding-block: 64px; border-top: 1px solid #d8ced5; }
+.hoyo-section-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; margin-bottom: 36px; }
+.hoyo-section-heading h2 { margin: 0; }
+.hoyo-section-heading p { color: #514755; }
+.hoyo-poster-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.hoyo-page figure { margin: 0; min-width: 0; }
+.hoyo-page figure a { display: block; }
+.hoyo-page figure img { width: 100%; height: auto; border-radius: 6px; }
+.hoyo-page figcaption { margin-top: 12px; font-size: 12px; line-height: 1.6; color: #635b65; }
+.hoyo-long-art { width: min(800px, 100%); margin-inline: auto !important; }
+.hoyo-recruitment { width: min(680px, 100%); }
+.hoyo-production { display: grid; grid-template-columns: 1fr 2fr; gap: 36px; padding-top: 36px; margin-top: 36px; border-top: 1px solid #d8ced5; }
+.hoyo-production h3 { font-family: var(--font-display); font-size: 20px; font-weight: 800; text-transform: uppercase; line-height: 1.5; }
+.hoyo-end { display: flex; justify-content: space-between; align-items: center; gap: 24px; border-top: 1px solid #d8ced5; padding-block: 40px 64px; }
+.hoyo-end p { font-size: 13px; color: #635b65; }
+.hoyo-back { font-size: 16px; color: #170a24; text-decoration: underline; text-underline-offset: 5px; }
+@media (max-width: 700px) {
+  .hoyo-hero { height: 540px; }
+  .hoyo-hero-copy { bottom: 32px; }
+  .hoyo-page h1 { font-size: 46px; }
+  .hoyo-page h2 { font-size: 28px; }
+  .hoyo-status { max-width: 26ch !important; }
+  .hoyo-intro, .hoyo-section-heading, .hoyo-production { grid-template-columns: 1fr; gap: 24px; }
+  .hoyo-intro { padding-block: 44px; }
+  .hoyo-section { padding-block: 40px; }
+  .hoyo-poster-pair { grid-template-columns: 1fr; gap: 32px; }
+  .hoyo-credentials { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .hoyo-end { flex-direction: column; align-items: start; }
+}
+@media (max-width: 360px) {
+  .hoyo-page h1 { font-size: 38px; }
+}
