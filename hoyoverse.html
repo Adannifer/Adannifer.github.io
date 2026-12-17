@@ -88,9 +88,11 @@
   </main>
   <script>
     try {
-      if (sessionStorage.getItem('jqHome') === 'adobe.html') {
+      const home = sessionStorage.getItem('jqHome');
+      if (home === 'adobe.html' || home === 'crunchyroll/') {
         document.querySelectorAll('a[href^="index.html"]').forEach(function(link) {
-          link.setAttribute('href', link.getAttribute('href').replace('index.html', 'adobe.html'));
+          const hash = home === 'crunchyroll/' && link.hash === '#live' ? '#product' : link.hash;
+          link.setAttribute('href', home + hash);
         });
       }
     } catch (error) {}
