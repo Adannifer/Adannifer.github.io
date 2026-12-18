@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TikTok Co-Create: Async Photo Booth &amp; Poster Remix in DM/Story</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside>
+    <div class="brand"><span class="note" aria-hidden="true">♪</span>TikTok <small>Product prototype</small></div>
+    <h1>Co-Create<span>.</span></h1>
+    <p id="intro"></p>
+    <div id="compare" class="toggle">
+      <button data-act="before">Before</button>
+      <button data-act="after">After</button>
+    </div>
+    <section id="steps"></section>
+    <footer>Jennifer Qian <span>/</span> Social Design</footer>
+  </aside>
+  <main>
+    <div id="views" class="toggle" aria-label="Switch view"></div>
+    <article aria-label="TikTok Co-Create">
+      <div id="screen"></div>
+      <output aria-live="polite"></output>
+      <dialog>
+        <h2>Start over?</h2>
+        <p>This clears the current collaboration on this device.</p>
+        <div class="row"><button data-act="cancel">Cancel</button><button class="primary" data-act="reset">Start over</button></div>
+      </dialog>
+    </article>
+    <input type="file" accept="image/*" hidden>
+  </main>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
