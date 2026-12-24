@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PWQJ7HBL');</script>
+  <!-- End Google Tag Manager -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-7615TEK1PY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7615TEK1PY');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jennifer Qian — Game Localization &amp; Strategy</title>
+  <meta name="description" content="Jennifer Qian · 游戏本地化、玩家社区与平台策略 | Game localization, fan communities and product experiments.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jenniferqian.art/tencent/">
+  <meta property="og:title" content="Jennifer Qian | Game Localization &amp; Strategy">
+  <meta property="og:description" content="Jennifer Qian · 游戏本地化、玩家社区与平台策略 | Game localization, fan communities and product experiments.">
+  <meta property="og:image" content="https://jenniferqian.art/og-uiux.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://jenniferqian.art/og-uiux.jpg">
+  <link rel="stylesheet" href="../style.css?v=40" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../theme-cream.css?v=19" />
+  <link rel="icon" href="../favicon.ico?v=1" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png?v=1" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=1" />
+  <style>
+    /* index preview: grid-first homepage */
+    #work{padding-top:calc(var(--nav-h, 72px) + 32px);}
+    .about-name{margin:0 0 clamp(2rem,4vw,3.5rem);}
+    .about-big{filter:url(#acid-about); user-select:none; font-family:'Inter',sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-0.045em; line-height:.86; font-size:clamp(3rem,11vw,11rem); color:#170a24; margin:0; white-space:nowrap;}
+    .about-big .about-q{color:#170a24; margin-left:.22em;}
+    .about-big .ac{display:inline-block;}
+    .about-big .about-star{display:inline-block; font-size:.55em; margin-left:.04em; position:relative; top:-.06em;}
+    .about-role{font-family:'Inter',sans-serif; font-weight:800; font-size:clamp(.75rem,1.1vw,1rem); letter-spacing:.2em; text-transform:uppercase; color:#4a1a6f; margin:14px 0 0;}
+    /* try: soft pink wash (no dots); nav frameless at top, framed after scroll */
+    body{background:#f7f1ea;}
+    #work{position:relative; isolation:isolate;}
+    .pink-band{position:absolute; left:0; right:0; top:0; height:clamp(300px,40vh,380px); z-index:-1; pointer-events:none; overflow:hidden;
+      background-color:#ff1aa8;
+      background-image:linear-gradient(to bottom, rgba(247,241,234,0) 0%, rgba(247,241,234,0) 45%, rgba(247,241,234,.55) 78%, rgba(247,241,234,.85) 100%), radial-gradient(rgba(120,10,80,.13) 1.2px, transparent 1.6px), linear-gradient(205deg, rgba(226,128,214,.75) 0%, rgba(255,26,168,0) 40%);
+      background-size:100% 100%, 14px 14px, 100% 100%;
+      transform:translateY(-101%); animation:bandDrop .9s cubic-bezier(.22,.8,.25,1) .35s forwards; will-change:transform;}
+    .pink-band svg{position:absolute; left:0; bottom:-1px; width:100%; height:90px; display:block; transform-origin:50% 100%; animation:waveSettle 1.2s ease-in-out 1.05s both;}
+    @keyframes bandDrop{to{transform:translateY(0);}}
+    @keyframes waveSettle{0%{transform:scaleY(1);} 30%{transform:scaleY(1.55);} 60%{transform:scaleY(.8);} 82%{transform:scaleY(1.12);} 100%{transform:scaleY(1);}}
+    @media (prefers-reduced-motion:reduce){ .pink-band{animation:none; transform:none;} .pink-band svg{animation:none;} }
+  </style>
+  <style>
+    #work .pink-band{height:clamp(540px,62vh,660px);}
+    #site-title{position:relative; z-index:2; text-align:center; padding:2vh 0 6vh; display:flex; flex-direction:column; align-items:center;}
+    #site-title .st-eyebrow{font-family:'Inter',sans-serif; font-weight:800; font-size:clamp(.7rem,.95vw,.9rem); line-height:1; letter-spacing:.32em; text-transform:uppercase; color:#170a24; margin:0;}
+    #site-title h1{font-family:'Inter',sans-serif; font-weight:900; font-size:clamp(3.2rem,11.5vw,11rem); line-height:.74; letter-spacing:-.055em; color:#170a24; margin:clamp(12px,1.55vw,26px) 0 0;}
+    #site-title h1{filter:url(#acid-title); user-select:none; cursor:default;}
+    #site-title h1 .st-star{display:inline-block; color:#fff; font-size:.55em; vertical-align:.45em; margin:0 .02em;}
+    #site-title h1 .st-star-in{display:inline-block; transform-origin:50% 55%; animation:stTwinkle 3.2s ease-in-out infinite;}
+    @keyframes stTwinkle{0%{transform:rotate(0) scale(1);} 40%{transform:rotate(36deg) scale(1.18);} 60%{transform:rotate(36deg) scale(1.18);} 100%{transform:rotate(72deg) scale(1);}}
+    @media (prefers-reduced-motion:reduce){ #site-title h1 .st-star-in{animation:none;} }
+    #site-title .st-row{display:flex; justify-content:center; flex-wrap:wrap; gap:10px 34px; margin:clamp(14px,1.75vw,30px) 0 0; font-family:'Inter',sans-serif; font-weight:800; font-size:clamp(.7rem,.95vw,.9rem); line-height:1; letter-spacing:.2em; text-transform:uppercase; color:#170a24;}
+    #site-title .st-row a{color:inherit; text-decoration:none;}
+  </style>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="./local.css">
+</head>
+<body>
+  <svg id="svg-filters" aria-hidden="true" focusable="false">
+    <defs>
+      <!-- Intro mercury melt: high-contrast gooey -->
+      <filter id="acid-gooey" x="-80%" y="-80%" width="260%" height="260%"
+              color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="blur" id="gooey-blur"/>
+        <feColorMatrix in="blur" mode="matrix"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"
+          id="gooey-matrix"/>
+      </filter>
+      <!-- Hero acid mouse: soft blob on letters -->
+      <filter id="acid-hero" x="-8%" y="-8%" width="116%" height="116%"
+              color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="0" result="blur" id="hero-blur"/>
+        <feColorMatrix in="blur" mode="matrix"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 28 -10"/>
+      </filter>
+      <filter id="acid-about" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="0" result="blur" id="about-blur"/>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 28 -10"/>
+      </filter>
+      <filter id="acid-title" x="-8%" y="-12%" width="116%" height="124%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="0" result="blur" id="title-blur"/>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 28 -10"/>
+      </filter>
+      <filter id="acid-bubble" x="-20%" y="-60%" width="140%" height="220%"
+              color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="0" result="blur" id="bubble-blur"/>
+        <feColorMatrix in="blur" mode="matrix"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 28 -10"/>
+      </filter>
+      <filter id="blob-gooey" x="-30%" y="-30%" width="160%" height="160%"
+              color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="12" result="blur"/>
+        <feColorMatrix in="blur" mode="matrix"
+          values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 16 -5"/>
+      </filter>
+    </defs>
+  </svg>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWQJ7HBL" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <canvas id="star-canvas" aria-hidden="true"></canvas>
+  <div id="blob-trail" aria-hidden="true"></div>
+
+  <!-- PHASE A: INTRO -->
+  <div id="intro">
+    <!-- Coin physical face — NOT under gooey filter -->
+    <div id="intro-coin-scene">
+      <div id="intro-coin">
+        <div id="coin-face"></div>
+      </div>
+    </div>
+    <!-- Acid zone: coin star + logo letters share the mercury gooey filter -->
+    <div id="acid-zone">
+      <div id="coin-star-wrap">
+        <div id="coin-star">★</div>
+      </div>
+      <div id="intro-logo">
+        <div id="intro-line1" class="intro-word">
+          <span class="iletter">J</span><span class="iletter">e</span><span class="iletter">n</span><span class="iletter">n</span><span class="iletter">i</span><span class="iletter">f</span><span class="iletter">e</span><span class="iletter">r</span>
+        </div>
+        <div id="intro-line-star" class="intro-word">
+          <span class="iletter iletter--star">★</span>
+        </div>
+        <div id="intro-line2" class="intro-word">
+          <span class="iletter iletter--pink">Q</span><span class="iletter iletter--pink">i</span><span class="iletter iletter--pink">a</span><span class="iletter iletter--pink">n</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <span id="nav-role" aria-hidden="true"><span data-en="Game Localization · Communities &amp; Platform Strategy">游戏本地化 · 玩家社区与平台策略</span></span>
+    <div id="nav-logo-slot">
+      <a href="./"><span id="nav-logo-text">Jennifer<span class="star-sep">★</span>Qian</span></a>
+    </div>
+    <div id="nav-links">
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <button type="button" id="lang">EN</button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <section id="hero" aria-hidden="true" style="height:0;min-height:0;padding:0;margin:0;overflow:hidden;"><div id="hero-content"><h1 id="hero-title"><span class="hw" id="hw-jennifer"><span class="hc"></span></span><span class="hw" id="hw-qian"><span class="hc"></span></span><span class="hw-star hc"></span></h1></div></section>
+    <!-- WORK -->
+    <section id="work">
+      <div class="pink-band" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path fill="#f7f1ea" d="M0,58 C180,28 360,28 540,52 C720,76 900,80 1080,54 C1260,28 1350,34 1440,48 L1440,90 L0,90 Z">
+        </path></svg>
+      </div>
+      <header id="site-title"><p class="st-eyebrow"><span data-en="Game Localization · Communities &amp; Platform Strategy">游戏本地化 · 玩家社区与平台策略</span></p><h1>JENNIFER<span class="st-star"><span class="st-star-in">★</span></span>QIAN</h1><div class="st-row"><span>New York, NY</span><a href="mailto:qianlinzhiyi@gmail.com">qianlinzhiyi@gmail.com</a></div></header>
+      <div class="work-group" id="digital">
+        <a href="../hoyoverse.html" target="_blank" rel="noopener">
+          <div class="visual hoyo"><img src="../hoyoverse/main-poster.jpg" alt=""></div>
+          <h2>HoYoverse Fan Expo ↗</h2><p><span data-en="Unofficial NYC fan festival · I lead ">纽约米哈游同人漫展 · 负责面向北美玩家的展会</span><strong data-en="visual localization">视觉本地化</strong><span data-en=" for North American fans, weaving yellow cabs and subway imagery into the campaign. My work spans English ticket guides, vendor badges and print preparation for merchandise.">，将纽约黄出租车和地铁元素融入主视觉与周边。统筹从英文票务指南、摊位证设计到周边印前制版的全流程。</span></p>
+        </a>
+        <a href="https://preview.shorthand.com/hfOMLqsL8sQOyncB" target="_blank" rel="noopener">
+          <div class="visual "><img src="../crunchyroll/anime-rise.jpg" alt=""></div>
+          <h2>Anime Rise ↗</h2><p><strong data-en="Global anime research">全球动漫市场研究</strong><span data-en=" · I organized box office data and Crunchyroll rankings into a visual story about the international reach of Japanese anime."> · 结构化梳理电影票房与 Crunchyroll 榜单，用数据可视化呈现日本动漫在海外的影响力。</span></p>
+        </a>
+        <div class="tools">
+          <a href="../fanscape.html" target="_blank" rel="noopener">
+            <div class="visual "><img src="../Fanscape/new_cover.png" alt=""></div>
+            <h2>Fanscape ↗</h2><p><strong data-en="User research">用户洞察与原型验证</strong><span data-en=" · Nine interviews and three prototypes shifted the focus from mood tracking to planning fan outings."> · 通过 9 次访谈、3 版原型，把产品重心从记录心情转向同好出行规划。</span></p>
+          </a>
+          <a href="../allknight.html" target="_blank" rel="noopener">
+            <div class="visual "><img src="../allknight_pic%20copy/final-photo.jpg" alt=""></div>
+            <h2>AllKnight ↗</h2><p><strong data-en="Creator communities">创作者生态</strong><span data-en=" · Vendor outreach and live activities brought New York artists and fans together."> · 通过摊主招募和现场互动，连接纽约同人创作者与观众。</span></p>
+          </a>
+          <a href="../crimepartner.html" target="_blank" rel="noopener">
+            <div class="visual "><img src="../crimepartner_pic%20copy/web/3.0/ed3-group.jpg" alt=""></div>
+            <h2>CrimePartner ↗</h2><p><span data-en="I helped build a fan event series "></span><strong data-en="from scratch">从 0 到 1</strong><span data-en=", bringing online communities together through character campaigns and live events."> 参与孵化系列漫展，通过角色宣传和线下活动把线上同好聚到一起。</span></p>
+          </a>
+        </div>
+        <h2 class="lab">AI &amp; Creative Tools</h2>
+        <div class="tools">
+        <a href="../tiktok/" target="_blank" rel="noopener">
+          <div class="visual phones"><img src="../tiktok-local/send.jpg" alt=""><img src="../tiktok-local/reveal.jpg" alt=""></div>
+          <h2>TikTok Co-Create ↗</h2><p><span data-en="Concept · Friends finish a shared photo strip asynchronously in DMs.">概念原型 · 两位好友在私信里接力完成一张合照。</span></p>
+        </a>
+        <a href="../kaomojicat.html" target="_blank" rel="noopener">
+          <div class="visual cat"><img src="../kaomoji/cat-icon.svg" alt=""></div>
+          <h2>Kaomoji Cat ↗</h2><p><span data-en="A Chrome extension built with Codex. Five iterations to simplify copying a kaomoji.">用 Codex 开发的 Chrome 扩展，5 轮迭代简化表情复制。</span></p>
+        </a>
+        <a href="https://jenniferqian.art/custom-editorial-poster-generator.html" target="_blank" rel="noopener">
+          <div class="visual "><img src="../90days/day10.png" alt=""></div>
+          <h2>Editorial Poster ↗</h2><p><span data-en="From my 90-day series · Turn a photo into a magazine cover.">90 天创作练习 · 上传照片，生成自己的杂志封面。</span></p>
+        </a>
+        </div>
+      </div>
+    </section>
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-header">
+        <span class="section-num">About</span>
+        <span class="section-rule"></span>
+      </div>
+      <div class="about-name">
+        <h2 class="about-big">Jennifer<span class="about-q">Qian</span><span class="about-star">★</span></h2>
+        <p class="about-role"><span data-en="Game Localization · Communities &amp; Platform Strategy">游戏本地化 · 玩家社区与平台策略</span></p>
+      </div>
+      <div id="about-content">
+        <div id="about-portrait">
+          <img src="../artist_pic.png" alt="Jennifer Qian" />
+        </div>
+        <div id="about-left">
+          <p class="about-statement"><span data-en="What brings players back for another round?">玩家为什么愿意再约一局？</span></p>
+          <p class="about-body"><span data-en="I studied Interactive Media Arts at NYU Tisch. Co-organizing fan events in New York got me curious about how a favorite character can bring strangers together. I explore those connections through interviews and prototypes. I also run nine social accounts and have earned 96.5K+ likes on TikTok.">我是 Jennifer，毕业于纽约大学 Tisch 互动媒体艺术专业。在纽约参与筹办同人展时，我开始留意陌生人怎样因一个角色结识彼此。现在我用访谈和交互原型研究这种联系，也在经营 9 个社交账号，TikTok 累计获赞 9.65 万以上。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div id="contact-inner">
+        <div class="section-header">
+          <span class="section-num">Contact</span>
+          <span class="section-rule"></span>
+        </div>
+        <h2 id="contact-cta">
+          Let's build<br/>something together<span class="pink-star">★</span>
+        </h2>
+
+        <div id="contact-rows">
+          <a class="contact-row" href="mailto:qianlinzhiyi@gmail.com">
+            <span class="contact-row-label">Email</span>
+            <span class="contact-row-value">qianlinzhiyi@gmail.com<span class="contact-row-arrow">↗</span></span>
+          </a>
+          <a class="contact-row" href="https://www.linkedin.com/in/jennifer-linzhiyi-qian/" target="_blank" rel="noopener">
+            <span class="contact-row-label">LinkedIn</span>
+            <span class="contact-row-value">Jennifer Qian<span class="contact-row-arrow">↗</span></span>
+          </a>
+          <a class="contact-row" href="https://www.tiktok.com/@qiezix_x" target="_blank" rel="noopener">
+            <span class="contact-row-label">TikTok</span>
+            <span class="contact-row-value">@qiezix_x<span class="contact-row-arrow">↗</span></span>
+          </a>
+        </div>
+        <div id="contact-foot">
+          <span>Jennifer Qian</span><span class="pink-star">★</span><span>New York, 2026</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="floating-logo" aria-hidden="true">
+    <span id="fl-text"><span class="fl-jennifer">Jennifer</span><span class="fl-star">★</span><span class="fl-qian">Qian</span></span>
+  </div>
+
+  <script src="../gradient.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="../main.js?v=31"></script>
+  <script src="../hero-dock.js?v=7"></script>
+  <script>
+  /* About name: same acid mercury mouse effect as the old hero */
+  (function(){
+    var h=document.querySelector('.about-big'); if(!h||!window.gsap) return;
+    h.querySelectorAll('.about-q').forEach(function(){});
+    function wrap(node){
+      [].slice.call(node.childNodes).forEach(function(n){
+        if(n.nodeType===3){ var f=document.createDocumentFragment(); n.textContent.split('').forEach(function(ch){ var sp=document.createElement('span'); sp.className='ac'; sp.textContent=ch; f.appendChild(sp); }); n.replaceWith(f); }
+        else if(!n.classList.contains('about-star')) wrap(n); else n.classList.add('ac');
+      });
+    }
+    wrap(h);
+    var chars=[].slice.call(h.querySelectorAll('.ac')), blur=document.getElementById('about-blur');
+    if(window.ScrollTrigger){
+      gsap.from(chars,{yPercent:60,opacity:0,duration:.7,stagger:.035,ease:'power3.out',scrollTrigger:{trigger:h,start:'top 85%',once:true}});
+    }
+    document.addEventListener('mousemove',function(e){
+      var r0=h.getBoundingClientRect(); if(r0.bottom<0||r0.top>innerHeight) return;
+      var maxF=0;
+      chars.forEach(function(c){
+        var r=c.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2, d=Math.hypot(e.clientX-cx,e.clientY-cy), rad=180;
+        if(d<rad){ var t=1-d/rad, f=t*t*32, a=Math.atan2(e.clientY-cy,e.clientX-cx); maxF=Math.max(maxF,t);
+          gsap.to(c,{x:-Math.cos(a)*f,y:-Math.sin(a)*f,duration:.28,ease:'power2.out',overwrite:'auto'}); }
+        else gsap.to(c,{x:0,y:0,duration:.85,ease:'elastic.out(1, 0.45)',overwrite:'auto'});
+      });
+      if(blur) gsap.to(blur,{attr:{stdDeviation:maxF*4.5},duration:.25,ease:'power2.out',overwrite:'auto'});
+    });
+  })();
+  </script>
+  <script>
+  /* Site title: acid mercury mouse effect */
+  (function(){
+    var h=document.querySelector('#site-title h1'); if(!h||!window.gsap) return;
+    function wrap(node){
+      [].slice.call(node.childNodes).forEach(function(n){
+        if(n.nodeType===3){ var fr=document.createDocumentFragment(); n.textContent.split('').forEach(function(ch){ var sp=document.createElement('span'); sp.className='tc'; sp.style.display='inline-block'; sp.textContent=ch; fr.appendChild(sp); }); n.replaceWith(fr); }
+        else if(n.classList && n.classList.contains('st-star')) n.classList.add('tc'); else wrap(n);
+      });
+    }
+    wrap(h);
+    var chars=[].slice.call(h.querySelectorAll('.tc')), blur=document.getElementById('title-blur');
+    gsap.from(chars,{yPercent:40,opacity:0,duration:.7,stagger:.03,ease:'power3.out',delay:.1});
+    document.addEventListener('mousemove',function(e){
+      var r0=h.getBoundingClientRect(); if(r0.bottom<0||r0.top>innerHeight) return;
+      var maxF=0;
+      chars.forEach(function(c){
+        var r=c.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2, d=Math.hypot(e.clientX-cx,e.clientY-cy), rad=200;
+        if(d<rad){ var t=1-d/rad, fo=t*t*34, a=Math.atan2(e.clientY-cy,e.clientX-cx); maxF=Math.max(maxF,t);
+          gsap.to(c,{x:-Math.cos(a)*fo,y:-Math.sin(a)*fo,duration:.28,ease:'power2.out',overwrite:'auto'}); }
+        else gsap.to(c,{x:0,y:0,duration:.85,ease:'elastic.out(1, 0.45)',overwrite:'auto'});
+      });
+      if(blur) gsap.to(blur,{attr:{stdDeviation:maxF*5},duration:.25,ease:'power2.out',overwrite:'auto'});
+    });
+  })();
+  </script>
+  <script src="./local.js"></script>
+</body>
+</html>
+
